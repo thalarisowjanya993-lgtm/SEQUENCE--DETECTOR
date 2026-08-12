@@ -1,0 +1,8 @@
+sequence-detector/
+├── README.md
+├── rtl/
+│   └── sequence_detector.v
+├── tb/
+│   └── sequence_detector_tb.v
+└── sim/
+    └── sequence_detector.vcd
